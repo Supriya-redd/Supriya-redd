@@ -31,11 +31,6 @@ An academic accessibility-focused desktop prototype that uses webcam-based facia
 
 A beginner-level data analysis project that calculates student totals and averages, identifies the top performer, and generates performance charts.
 
-### [Personal Portfolio](https://github.com/Supriya-redd/supriya_portfolio)
-**HTML · CSS · JavaScript**
-
-A static personal portfolio website presenting my background, skills, and academic project.
-
 ## 🏆 Certifications & Recognition
 
 - AI-ML Virtual Internship — EduSkills in collaboration with AICTE (June 2025)

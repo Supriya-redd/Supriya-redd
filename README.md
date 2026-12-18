@@ -5,7 +5,7 @@
 I'm a 2026 Computer Science and Engineering graduate from GITAM University, interested in Python development, backend technologies, databases, and building practical software projects.
 
 - 🔭 Building my skills through hands-on Python projects.
-- 🌱 Learning Django, Flask, SQL, and backend development.
+- 🌱 Learning Django, FastAPI, SQL, and backend development.
 - 💻 Interested in entry-level Python Developer and Software Developer opportunities.
 - 📍 Hyderabad, India
 
